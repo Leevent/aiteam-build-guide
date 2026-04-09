@@ -1,0 +1,26 @@
+name: ✨ 新範例 / 新章節提案
+description: 想新增某種情境的範例、或補一個缺失的章節
+title: "[feat] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: 你的使用情境
+      description: 為什麼需要這個？目前的文件為什麼不夠？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你建議的內容
+      description: 大綱、草稿、或想法都可以
+    validations:
+      required: true
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: 你願意貢獻嗎？
+      options:
+        - label: 我願意自己寫 PR
+        - label: 我只是提想法，希望有人認領

@@ -1,0 +1,35 @@
+name: 🌱 案例分享
+description: 你用這套架構建成的真實 AI Team（可匿名）
+title: "[case] "
+labels: [case-study]
+body:
+  - type: input
+    id: nickname
+    attributes:
+      label: 稱呼（可匿名）
+      placeholder: 「一位自由工作者」或你的 GitHub handle
+    validations:
+      required: true
+  - type: input
+    id: scale
+    attributes:
+      label: 規模
+      description: 幾個主管 / 幾個 sub-agent / 幾個 skill / 幾個 persona？
+      placeholder: 3 主管 + 8 sub-agents + 20 skills + 2 persona
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 你用它做什麼
+      description: 日常工作流、產出類型、受眾
+    validations:
+      required: true
+  - type: textarea
+    id: learnings
+    attributes:
+      label: 建置過程的學習
+      description: 什麼最有用？什麼被你刪掉了？什麼你額外加了？
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截圖 / 檔案結構（選填）
+      description: 可以只截 CLAUDE.md 大綱或資料夾 tree，敏感內容請打碼

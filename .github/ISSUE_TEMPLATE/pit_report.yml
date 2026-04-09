@@ -1,0 +1,38 @@
+name: 🕳️ 踩坑回報
+description: 你照著建置時遇到的新坑、或既有坑的新解法
+title: "[pit] "
+labels: [pit-report, enhancement]
+body:
+  - type: input
+    id: runtime
+    attributes:
+      label: 你的 runtime
+      description: Claude Code / Cursor / Aider / 其他
+      placeholder: Claude Code v1.x + Windows 11
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: 踩到坑的位置
+      description: 在哪個 Step 或章節？
+      placeholder: 03 建置手冊 Step 7
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 症狀
+      description: 發生了什麼？預期是什麼？
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 你的解法（如果有）
+      description: 怎麼繞過？或者你還卡著？
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 是否建議補進 06 踩坑章節
+      description: 如果你覺得這個坑其他人也會踩，描述你想補的內容

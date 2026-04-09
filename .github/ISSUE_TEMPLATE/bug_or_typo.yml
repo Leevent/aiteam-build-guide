@@ -1,0 +1,25 @@
+name: 🐛 錯字 / 死連結 / 事實錯誤
+description: 指出文件中的 typo、壞掉的連結、或與實際不符的內容
+title: "[bug] "
+labels: [bug, documentation]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: 檔案位置
+      description: 哪個檔案？哪一行或哪個段落？
+      placeholder: 03_建置手冊_從零到一.md Step 4.5
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 問題描述
+      description: 錯在哪？應該是什麼？
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 佐證（選填）
+      description: 如果是事實錯誤，請貼上正確資訊的來源連結
